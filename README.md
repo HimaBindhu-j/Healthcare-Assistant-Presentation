@@ -22,3 +22,11 @@ A RAG-based AI chatbot developed using Python, Gemini API, LangChain, ChromaDB a
 - Render Cloud Hosting
 
 **Disclaimer:** This application is intended for general healthcare education only.
+
+## Project Presentation
+
+[View Project PPT](./Healthcare_Information_Assistant.pptx)
+
+## Live Chatbot
+
+[Open Healthcare Information Assistant](https://healthcare-information-assistant.onrender.com)
